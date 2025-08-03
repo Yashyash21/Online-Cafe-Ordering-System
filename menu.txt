@@ -1,0 +1,5 @@
+1,Coffee,50
+2,Tea,30
+3,Sandwich,80
+4,Cake,100
+5,Juice,40
